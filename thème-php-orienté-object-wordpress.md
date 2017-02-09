@@ -1,5 +1,5 @@
-# # thème php orienté object wordpress
-************Nécessite une connaissance de base de l'architecture wordpress et une bonne initiation avec la POO PHP (classes, namespaces etc..)************
+# thème php orienté object wordpress
+**Nécessite une connaissance de base de l'architecture wordpress et une bonne initiation avec la POO PHP (classes, namespaces etc..)**
 
 Pour les adeptes de la POO avec PHP et qui veulent en faire sur wordpress dans leurs templates :1st_place_medal: 
 ## ## Arborescence
