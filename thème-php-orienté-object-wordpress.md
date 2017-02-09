@@ -6,6 +6,6 @@ Pour les adeptes de la POO avec PHP et qui veulent en faire sur wordpress dans l
 Vous retrouver le dossier ``````/mytheme`````` qui correspond au dossier thème que l'on met dans ``````/wp-content/themes/``````
 
 Il comprend : les éléments suivants
-* * * * * * /core => Qui contient nos différentes classes PHP dans leur namespace qui correspond à l'arborescence du fichier
+* * * * * * /core => Qui contient nos différentes classes PHP dans leur namespace qui correspond à l'arborescence du dossier /Core
 * * * * * * functions.php => Qui contient notre autoload pour nos classes
 
